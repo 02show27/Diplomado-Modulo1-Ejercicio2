@@ -1,38 +1,9 @@
-// ================================================
-// IMPORT FASHION INVENTORY SYSTEM v2.0
-// Módulo 1 - Ejercicio 2
-// Archivo: productos.js
-//
-// Evolución del Gestor de Inventario de clase.
-//
-// En clase:
-// producto = { id, nombre, precio, stock }
-//
-// Proyecto final:
-// prenda = {
-//     id,
-//     nombre,
-//     categoria,
-//     origen,
-//     marca,
-//     precioCompra,
-//     precioVenta,
-//     cantidad
-// }
-// ============================================
 
-// ============================================
-// ARRAY DE OBJETOS
-// Estructura principal del inventario.
-// ============================================
 
 let inventario = [];
 let siguienteId = 1;
 
-// ================================================
-// AGREGAR PRENDA
-// Aplica: objetos + push()
-// ================================================
+
 
 function agregarPrenda(nombre, categoria, origen, marca, precioCompra, precioVenta, cantidad) {
     const prenda = {
@@ -50,10 +21,7 @@ function agregarPrenda(nombre, categoria, origen, marca, precioCompra, precioVen
     console.log("\nPrenda agregada correctamente.");
 }
 
-// ===================================================
-// LISTAR PRENDAS
-// Aplica: forEach()
-// ============================================
+
 
 function listarPrendas() {
     if (inventario.length === 0) {
@@ -68,10 +36,7 @@ function listarPrendas() {
     });
 }
 
-// ===================================================
-// MOSTRAR PRENDA
-// Recibe un objeto y muestra sus propiedades.
-// ============================================
+
 
 function mostrarPrenda(prenda) {
     const gananciaUnidad = prenda.precioVenta - prenda.precioCompra;
@@ -90,10 +55,7 @@ function mostrarPrenda(prenda) {
     console.log("------------------------------------------");
 }
 
-// ============================================
-// BUSCAR PRENDA
-// Aplica: find()
-// ============================================
+
 
 function buscarPrenda(nombre) {
     return inventario.find((prenda) =>
@@ -101,10 +63,7 @@ function buscarPrenda(nombre) {
     );
 }
 
-// ============================================
-// ELIMINAR PRENDA
-// Aplica: findIndex() + splice()
-// ============================================
+
 
 function eliminarPrenda(id) {
     const indice = inventario.findIndex((prenda) => prenda.id === id);
@@ -119,11 +78,7 @@ function eliminarPrenda(id) {
     return true;
 }
 
-// ============================================
-// EDITAR PRENDA
-// Evolución del ejercicio base.
-// Aplica: find()
-// ============================================
+
 
 function editarPrenda(id, nombre, categoria, origen, marca, precioCompra, precioVenta, cantidad) {
     const prenda = inventario.find((item) => item.id === id);
@@ -145,10 +100,7 @@ function editarPrenda(id, nombre, categoria, origen, marca, precioCompra, precio
     return true;
 }
 
-// ============================================
-// CALCULAR INVERSIÓN TOTAL
-// Aplica: reduce()
-// ============================================
+
 
 function calcularInversionTotal() {
     return inventario.reduce((total, prenda) => {
@@ -156,10 +108,6 @@ function calcularInversionTotal() {
     }, 0);
 }
 
-// ============================================
-// CALCULAR VALOR TOTAL DE VENTA
-// Aplica: reduce()
-// ============================================
 
 function calcularValorVentaTotal() {
     return inventario.reduce((total, prenda) => {
@@ -167,10 +115,7 @@ function calcularValorVentaTotal() {
     }, 0);
 }
 
-// ============================================
-// CALCULAR UTILIDAD ESPERADA
-// Aplica: reduce()
-// ============================================
+
 
 function calcularUtilidadEsperada() {
     return inventario.reduce((total, prenda) => {
@@ -178,10 +123,7 @@ function calcularUtilidadEsperada() {
     }, 0);
 }
 
-// ============================================
-// PRENDA CON MAYOR GANANCIA
-// Aplica: reduce()
-// ============================================
+
 
 function prendaMayorGanancia() {
     if (inventario.length === 0) return null;
@@ -194,10 +136,6 @@ function prendaMayorGanancia() {
     });
 }
 
-// ============================================
-// PRENDA CON MENOR GANANCIA
-// Aplica: reduce()
-// ============================================
 
 function prendaMenorGanancia() {
     if (inventario.length === 0) return null;
@@ -210,19 +148,12 @@ function prendaMenorGanancia() {
     });
 }
 
-// ============================================
-// STOCK TOTAL
-// Aplica: reduce()
-// ============================================
+
 
 function stockTotal() {
     return inventario.reduce((total, prenda) => total + prenda.cantidad, 0);
 }
 
-// ============================================
-// FILTRAR POR ORIGEN
-// Aplica: filter()
-// ============================================
 
 function filtrarPorOrigen(origen) {
     return inventario.filter((prenda) =>
@@ -230,11 +161,7 @@ function filtrarPorOrigen(origen) {
     );
 }
 
-// ============================================
-// EXPORTAR FUNCIONES
-// Permite usar estas funciones desde inventario.js
-// mediante require().
-// ============================================
+
 
 module.exports = {
     agregarPrenda,
