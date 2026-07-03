@@ -1,0 +1,94 @@
+# =====================================================
+# IMPORT FASHION INVENTORY SYSTEM v2.0
+# Módulo 1 - Ejercicio 2
+#
+# Evolución del Gestor de Inventario desarrollado
+# durante la Sesión 3 del Diplomado Full Stack.
+#
+# Este archivo especifica los archivos y carpetas
+# que Git no debe incluir en el repositorio.
+# =====================================================
+
+# =====================================================
+# DEPENDENCIAS DE NODE.JS
+# =====================================================
+
+node_modules/
+
+# =====================================================
+# VARIABLES DE ENTORNO
+# =====================================================
+
+.env
+.env.local
+.env.development.local
+.env.production.local
+.env.test.local
+
+# =====================================================
+# ARCHIVOS DEL SISTEMA OPERATIVO
+# =====================================================
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# =====================================================
+# ARCHIVOS DE REGISTRO (LOGS)
+# =====================================================
+
+*.log
+logs/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =====================================================
+# ARCHIVOS TEMPORALES
+# =====================================================
+
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# =====================================================
+# CONFIGURACIÓN DE EDITORES
+# =====================================================
+
+.vscode/
+.idea/
+
+# Si deseas compartir la configuración de Visual Studio Code,
+# elimina la línea ".vscode/".
+
+# =====================================================
+# COBERTURA DE PRUEBAS
+# =====================================================
+
+coverage/
+
+# =====================================================
+# CACHÉ
+# =====================================================
+
+.cache/
+.npm/
+
+# =====================================================
+# CARPETAS GENERADAS AUTOMÁTICAMENTE
+# =====================================================
+
+dist/
+build/
+
+# =====================================================
+# ARCHIVOS QUE SÍ DEBEN SUBIRSE AL REPOSITORIO
+# =====================================================
+
+# package.json
+# package-lock.json
+# README.md
+# .gitignore
+# src/

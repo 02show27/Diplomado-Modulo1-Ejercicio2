@@ -1,0 +1,31 @@
+{
+  "name": "import-fashion-inventory-system",
+  "version": "2.0.0",
+  "description": "Evolución del Gestor de Inventario desarrollado durante el Módulo 1 - Ejercicio 2 del Diplomado Full Stack. El proyecto administra un inventario de prendas importadas utilizando Arrays, Objetos, Funciones y Node.js.",
+  "main": "src/inventario.js",
+  "scripts": {
+    "start": "node src/inventario.js"
+  },
+  "keywords": [
+    "javascript",
+    "nodejs",
+    "arrays",
+    "objetos",
+    "funciones",
+    "inventario",
+    "gestion",
+    "ropa",
+    "prendas",
+    "importaciones",
+    "fullstack"
+  ],
+  "author": "Jhonny Tito Castro",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/02show27/import-fashion-inventory-system.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
